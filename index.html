@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <title>Galeria de Arte Histórica</title> <!-- Título da página mais chamativo -->
+</head>
+<body>
+
+    <header>
+        <h1>Obras que Marcaram a História</h1> <!-- Título principal mais direto e impactante -->
+        <div class="search-container"> <!-- Container para alinhar a busca e o botão -->
+            <input type="text" id="search-input" placeholder="Digite o nome da arte, ano, ou autor"> <!-- ID adicionado para o JavaScript -->
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+        </div>
+    </header>  
+
+    <main>
+        <!-- Seção para os botões de filtro -->
+        <section class="filter-section">
+            <div class="filter-container">
+                <!-- Os botões de filtro serão inseridos aqui via JavaScript -->
+            </div>
+        </section>
+        <section class="card-container">
+            <!-- Os cards das obras de arte serão inseridos aqui dinamicamente -->
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="footer-links">
+            <li>
+                <a href="https://www.instagram.com/sofaltapilar/">Instagram</a>
+            </li>
+        </ul>
+    </footer>
+
+    <!-- Estrutura do Modal (inicialmente oculto) -->
+    <div id="modal-container" class="modal-backdrop"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
